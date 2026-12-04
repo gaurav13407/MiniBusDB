@@ -6,6 +6,7 @@ add_executable(minibus_tests
     types/schema_test.cpp
     types/tuple_test.cpp
     types/tabel_test.cpp
+    storage/table_persistence_test.cpp
 )
 
 target_link_libraries(minibus_tests

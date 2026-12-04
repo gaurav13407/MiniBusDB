@@ -1,3 +1,4 @@
+#pragma once
 #include "types/schema.h"
 #include "types/tuple.h"
 #include "types/value.h"
@@ -19,5 +20,6 @@ namespace minibus {
             Table& operator=(const Table&) = delete;
             Table(Table&&) = delete;
             Table& operator=(Table&&) = delete;
+            const Schema& GetSchema() const;
     };
 }

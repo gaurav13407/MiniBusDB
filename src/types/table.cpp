@@ -17,4 +17,7 @@ namespace minibus {
     const Tuple& Table::GetTuple(std::size_t index) const{
         return rows_.at(index);
     }
+    const Schema& Table::GetSchema() const{
+        return schema_;
+    }
 }
