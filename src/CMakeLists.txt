@@ -4,6 +4,7 @@ add_library(minibus
     types/value.cpp
     types/column.cpp
     types/schema.cpp
+    types/tuple.cpp
 )
 
 # Public include directory

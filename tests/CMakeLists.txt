@@ -4,6 +4,7 @@ add_executable(minibus_tests
     types/value_test.cpp
     types/column_test.cpp
     types/schema_test.cpp
+    types/tuple_test.cpp
 )
 
 target_link_libraries(minibus_tests
