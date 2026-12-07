@@ -20,6 +20,7 @@ class Value{
         static Value Null(TypeId type);
         TypeId GetType() const;
         bool IsNull() const;
+        std::string ToString() const;
     template<typename T>
         T GetAs() const{
             if(is_null_){

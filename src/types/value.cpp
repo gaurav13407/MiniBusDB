@@ -43,3 +43,24 @@ bool minibus::Value::IsNull() const{
     return is_null_;
 }
 
+std::string minibus::Value::ToString() const {
+    if (is_null_) {
+        return "NULL";
+    }
+
+    switch (type_) {
+        case TypeId::BOOLEAN:
+            return std::get<bool>(data_) ? "TRUE" : "FALSE";
+        case TypeId::INTEGER:
+            return std::to_string(std::get<int32_t>(data_));
+        case TypeId::BIGINT:
+            return std::to_string(std::get<int64_t>(data_));
+        case TypeId::VARCHAR:
+            return std::get<std::string>(data_);
+        case TypeId::INVALID:
+            return "INVALID";
+    }
+
+    return "INVALID";
+}
+

@@ -7,6 +7,7 @@ add_executable(minibus_tests
     types/tuple_test.cpp
     types/tabel_test.cpp
     storage/table_persistence_test.cpp
+    cli/database_cli_test.cpp
 )
 
 target_link_libraries(minibus_tests

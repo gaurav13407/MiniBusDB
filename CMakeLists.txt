@@ -16,6 +16,8 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Add project source directory
 add_subdirectory(src)
+add_executable(minibus_cli src/main.cpp)
+target_link_libraries(minibus_cli PRIVATE minibus)
 include(CTest)
 
 if(BUILD_TESTING)

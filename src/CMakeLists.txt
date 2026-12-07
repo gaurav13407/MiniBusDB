@@ -7,6 +7,7 @@ add_library(minibus
     types/tuple.cpp
     types/table.cpp
     storage/table_persistence.cpp
+    cli/database_cli.cpp
 )
 
 # Public include directory
