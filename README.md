@@ -67,4 +67,34 @@ Planned components are not necessarily implemented yet.
 
 MIT License (planned).
 
+## Install Dependencies
+
+Before building MiniBusDB, install CMake, Ninja, a C++20 compiler, and GoogleTest for your operating system.
+
+### macOS
+
+Install Xcode Command Line Tools and the dependencies with Homebrew:
+
+```bash
+xcode-select --install
+brew install cmake ninja googletest
+```
+
+### Windows
+
+Install Visual Studio Build Tools with the **Desktop development with C++** workload. Install CMake and Ninja as well. With Chocolatey, you can install CMake and Ninja using PowerShell:
+
+```powershell
+choco install cmake ninja
+```
+
+Install GoogleTest separately, or configure CMake to fetch it if the project’s `CMakeLists.txt` supports that.
+
+### Linux (Ubuntu/Debian)
+
+```bash
+sudo apt update
+sudo apt install build-essential cmake ninja-build libgtest-dev
+```
+
 # MiniBusDB
